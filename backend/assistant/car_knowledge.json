@@ -1,0 +1,900 @@
+{
+  "cars": {
+    "maruti_swift": {
+      "brand": "Maruti Suzuki", "model": "Swift", "type": "Hatchback",
+      "price_range": "₹5.99L - ₹8.99L", "engine": "1.2L Dual Jet, 89 bhp, 113 Nm",
+      "mileage": "23.2 kmpl", "fuel": "Petrol", "transmission": "5MT / 5AMT",
+      "seating": 5, "boot": "268L", "safety_rating": "3-star Global NCAP",
+      "airbags": 2, "safety_features": "ABS, EBD",
+      "infotainment": "7-inch SmartPlay Pro+",
+      "key_features": "Rear camera, cruise control, auto headlamps, keyless entry",
+      "pros": "Best-in-class fuel efficiency, sporty look, peppy engine, wide Maruti service network",
+      "cons": "Small 268L boot, only 2 airbags, no rear AC vents in base variant",
+      "rivals": "Tata Tiago, Hyundai Grand i10 Nios, Renault Kwid",
+      "keywords": ["swift", "maruti swift", "swift dzire"]
+    },
+    "maruti_baleno": {
+      "brand": "Maruti Suzuki", "model": "Baleno", "type": "Premium Hatchback",
+      "price_range": "₹6.61L - ₹9.88L", "engine": "1.2L Dual Jet, 89 bhp, 113 Nm",
+      "mileage": "22.35 kmpl", "fuel": "Petrol", "transmission": "5MT / AMT",
+      "seating": 5, "boot": "318L", "safety_rating": "2-star Global NCAP",
+      "airbags": 6, "safety_features": "ABS, EBD, ESP, Hill Hold",
+      "infotainment": "9-inch SmartPlay Pro+", "wireless_charging": true,
+      "key_features": "HUD (Head-Up Display), 360-degree camera, connected car tech, rear AC vents",
+      "pros": "Spacious cabin, 6 airbags, HUD display, better boot than Swift",
+      "cons": "Low safety rating despite 6 airbags, not as sporty as Swift",
+      "rivals": "Hyundai i20, Honda Jazz, Toyota Glanza",
+      "keywords": ["baleno", "maruti baleno", "nexa baleno"]
+    },
+    "maruti_brezza": {
+      "brand": "Maruti Suzuki", "model": "Brezza", "type": "Compact SUV",
+      "price_range": "₹8.34L - ₹14.14L", "engine": "1.5L K-Series, 103 bhp, 137 Nm",
+      "mileage": "19.80 kmpl", "fuel": "Petrol", "transmission": "5MT / 6AT",
+      "seating": 5, "boot": "328L", "safety_rating": "4-star NCAP",
+      "airbags": 6, "safety_features": "ABS, EBD, ESP, Hill Hold, TPMS",
+      "infotainment": "9-inch SmartPlay Pro+",
+      "key_features": "Sunroof, wireless charging, 360-camera, connected car, rear AC vents, cruise control",
+      "pros": "Strong brand reputation, good mileage for SUV, feature-rich top variant, wide service network",
+      "cons": "No diesel option, petrol-only, slightly less powerful than rivals",
+      "rivals": "Hyundai Venue, Kia Sonet, Tata Nexon, Mahindra XUV300",
+      "keywords": ["brezza", "vitara brezza", "maruti brezza"]
+    },
+    "maruti_dzire": {
+      "brand": "Maruti Suzuki", "model": "Dzire", "type": "Compact Sedan",
+      "price_range": "₹6.79L - ₹9.44L", "engine": "1.2L Dual Jet, 89 bhp, 113 Nm",
+      "mileage": "24.12 kmpl (CNG: 31.12 km/kg)", "fuel": "Petrol / CNG",
+      "transmission": "5MT / AMT", "seating": 5, "boot": "378L",
+      "safety_rating": "3-star Global NCAP", "airbags": 2,
+      "safety_features": "ABS, EBD",
+      "key_features": "CNG factory-fitted option, large boot, comfortable ride for Tier-2 cities",
+      "pros": "Largest boot in segment, excellent mileage especially CNG, low running cost",
+      "cons": "Only 2 airbags, basic safety features, average highway performance",
+      "rivals": "Honda Amaze, Hyundai Aura, Tata Tigor",
+      "keywords": ["dzire", "swift dzire", "maruti dzire"]
+    },
+    "maruti_grand_vitara": {
+      "brand": "Maruti Suzuki", "model": "Grand Vitara", "type": "Midsize SUV",
+      "price_range": "₹10.70L - ₹19.99L", "engine": "1.5L Mild Hybrid / 1.5L Strong Hybrid",
+      "mileage": "21.11 kmpl (mild) / 27.97 kmpl (strong hybrid)", "fuel": "Petrol Hybrid",
+      "transmission": "5MT / 6AT / e-CVT (hybrid)", "seating": 5, "boot": "373L",
+      "safety_rating": "3-star Global NCAP", "airbags": "6",
+      "safety_features": "ABS, EBD, ESP, Hill Hold, TPMS, 6 airbags",
+      "key_features": "Strong hybrid (27+ kmpl), panoramic sunroof, 360-camera, head-up display, connected car",
+      "pros": "Exceptional hybrid mileage (27+ kmpl), feature-rich, good highway comfort",
+      "cons": "Strong hybrid is expensive, no diesel, less luggage space with hybrid battery",
+      "rivals": "Hyundai Creta, Kia Seltos, Skoda Kushaq, VW Taigun",
+      "keywords": ["grand vitara", "vitara", "maruti vitara", "grand vitara hybrid"]
+    },
+    "hyundai_creta": {
+      "brand": "Hyundai", "model": "Creta", "type": "Compact SUV",
+      "price_range": "₹11.11L - ₹20.45L",
+      "engine": "1.5L Petrol NA (115 bhp) / 1.5L Turbo Petrol (160 bhp) / 1.5L Diesel (116 bhp)",
+      "mileage": "17.4 kmpl (petrol) / 21.4 kmpl (diesel)", "fuel": "Petrol / Diesel",
+      "transmission": "6MT / CVT / 7DCT / 6AT", "seating": 5, "boot": "433L",
+      "safety_rating": "5-star ANCAP / 3-star BNVSAP", "airbags": "6",
+      "safety_features": "6 airbags, ABS, EBD, ESC, VSM, Hill Assist, TPMS, ADAS Level 2",
+      "infotainment": "10.25-inch touchscreen + 10.25-inch digital cluster",
+      "key_features": "ADAS Level 2, panoramic sunroof, Bose sound system, 360-camera, ventilated seats, connected car",
+      "pros": "Best ADAS features in segment, powerful turbo engine, massive feature list, strong resale value",
+      "cons": "Expensive top variants, turbo DCT can feel jerky in traffic, average ride quality",
+      "rivals": "Kia Seltos, Maruti Grand Vitara, Skoda Kushaq, VW Taigun, MG Astor",
+      "keywords": ["creta", "hyundai creta", "creta petrol", "creta diesel", "creta turbo"]
+    },
+    "hyundai_i20": {
+      "brand": "Hyundai", "model": "i20", "type": "Premium Hatchback",
+      "price_range": "₹7.04L - ₹13.07L",
+      "engine": "1.2L Petrol (83 bhp) / 1.0L Turbo GDi (120 bhp) / 1.5L Diesel (100 bhp)",
+      "mileage": "20.35 kmpl (petrol) / 24.35 kmpl (diesel)", "fuel": "Petrol / Diesel",
+      "transmission": "5MT / iVT / 7DCT / 6MT", "seating": 5, "boot": "311L",
+      "safety_rating": "3-star Global NCAP", "airbags": "6",
+      "safety_features": "6 airbags, ABS, EBD, ESC, Hill Assist, TPMS",
+      "key_features": "10.25-inch infotainment, Bose sound, sunroof, wireless charging, rear AC vents",
+      "pros": "Powerful turbo engine option, feature-loaded, Bose audio, sporty design",
+      "cons": "Turbo DCT is expensive, average boot space, rear seat slightly cramped",
+      "rivals": "Maruti Baleno, Tata Altroz, VW Polo, Honda Jazz",
+      "keywords": ["i20", "hyundai i20", "elite i20", "i20 turbo"]
+    },
+    "hyundai_venue": {
+      "brand": "Hyundai", "model": "Venue", "type": "Compact SUV",
+      "price_range": "₹7.94L - ₹13.26L",
+      "engine": "1.2L Petrol (82 bhp) / 1.0L Turbo GDi (120 bhp) / 1.5L CRDi Diesel (100 bhp)",
+      "mileage": "17.52 kmpl (petrol) / 23.41 kmpl (diesel)", "fuel": "Petrol / Diesel",
+      "transmission": "5MT / iMT / 7DCT / 6MT", "seating": 5, "boot": "350L",
+      "safety_rating": "3-star Global NCAP", "airbags": "6",
+      "safety_features": "ABS, EBD, ESC, Hill Assist, 6 airbags",
+      "key_features": "10.25-inch infotainment, connected car (BlueLink), sunroof, wireless charging",
+      "pros": "Strong connected features, turbo engine option, compact city-friendly size",
+      "cons": "Cramped rear seat, not the best ride quality on bad roads",
+      "rivals": "Kia Sonet, Maruti Brezza, Tata Nexon, Renault Kiger, Nissan Magnite",
+      "keywords": ["venue", "hyundai venue"]
+    },
+    "hyundai_verna": {
+      "brand": "Hyundai", "model": "Verna", "type": "Midsize Sedan",
+      "price_range": "₹10.90L - ₹17.37L",
+      "engine": "1.5L Petrol NA (115 bhp) / 1.5L Turbo Petrol (160 bhp)",
+      "mileage": "17.7 kmpl (NA) / 20.6 kmpl (turbo)", "fuel": "Petrol",
+      "transmission": "6MT / CVT / 7DCT", "seating": 5, "boot": "528L",
+      "safety_rating": "6-star ANCAP", "airbags": "6",
+      "safety_features": "6 airbags, ABS, EBD, ESC, VSM, TPMS, ADAS Level 2, front parking sensors",
+      "key_features": "ADAS Level 2, 10.25-inch display, Bose sound, ventilated front seats, panoramic sunroof, 64-color ambient lighting",
+      "pros": "Safest car in segment (6-star ANCAP), ADAS, Bose audio, large boot, premium feel",
+      "cons": "No diesel option, expensive top variant, slightly soft suspension",
+      "rivals": "Honda City, Skoda Slavia, VW Virtus, Maruti Ciaz",
+      "keywords": ["verna", "hyundai verna", "new verna"]
+    },
+    "tata_nexon": {
+      "brand": "Tata Motors", "model": "Nexon", "type": "Compact SUV",
+      "price_range": "₹8.10L - ₹15.50L",
+      "engine": "1.2L Turbo Petrol (120 bhp, 170 Nm) / 1.5L Diesel (115 bhp, 260 Nm)",
+      "mileage": "17.04 kmpl (petrol) / 23.23 kmpl (diesel)", "fuel": "Petrol / Diesel",
+      "transmission": "6MT / AMT / 6DCA", "seating": 5, "boot": "350L",
+      "safety_rating": "5-star NCAP (highest in segment)", "airbags": "6",
+      "safety_features": "6 airbags, ABS, EBD, ESP, Hill Hold, TPMS, rear disc brakes",
+      "infotainment": "10.25-inch floating touchscreen",
+      "key_features": "5-star safety, rear disc brakes, panoramic sunroof, JBL sound, iRA connected car, air purifier",
+      "pros": "Best safety rating in class, powerful diesel, rear disc brakes, strong road presence",
+      "cons": "DCA (dual clutch) can be jerky, after-sales service inconsistency in some cities",
+      "rivals": "Maruti Brezza, Hyundai Venue, Kia Sonet, Renault Kiger, Nissan Magnite",
+      "keywords": ["nexon", "tata nexon", "nexon petrol", "nexon diesel", "nexon ev"]
+    },
+    "tata_nexon_ev": {
+      "brand": "Tata Motors", "model": "Nexon EV", "type": "Electric Compact SUV",
+      "price_range": "₹14.74L - ₹19.94L",
+      "battery": "Medium: 30 kWh / Long Range: 40.5 kWh",
+      "range": "Medium: 312 km / Long Range: 465 km (ARAI)",
+      "motor_power": "129 bhp (Medium) / 143 bhp (Long Range)",
+      "charging": "AC: 7.2 kW (6-8 hrs) / DC Fast: 50 kW (60 min to 80%)",
+      "fuel": "Electric", "transmission": "Single-speed automatic",
+      "seating": 5, "boot": "350L",
+      "safety_rating": "5-star NCAP", "airbags": "6",
+      "key_features": "5-star safety, regenerative braking, iRA connected car, fast charging support, air purifier",
+      "pros": "Best range in segment, 5-star safety, strong performance, good resale due to Tata trust",
+      "cons": "Charging infra still growing, higher price than petrol, range drops in AC/highway use",
+      "rivals": "MG ZS EV, Tata Punch EV, Mahindra XUV400 EV, Citroen eC3",
+      "keywords": ["nexon ev", "tata ev", "nexon electric", "electric nexon"]
+    },
+    "tata_punch": {
+      "brand": "Tata Motors", "model": "Punch", "type": "Micro SUV",
+      "price_range": "₹6.13L - ₹10.12L",
+      "engine": "1.2L Revotron Petrol, 86 bhp, 113 Nm",
+      "mileage": "18.97 kmpl", "fuel": "Petrol / CNG",
+      "transmission": "5MT / AMT", "seating": 5, "boot": "366L",
+      "safety_rating": "5-star Global NCAP (best in class)", "airbags": "2-4",
+      "safety_features": "ABS, EBD, ESP, Hill Hold, Corner Stability Control",
+      "key_features": "5-star safety at this price, high ground clearance (187mm), adventure styling",
+      "pros": "Highest safety rating in micro-SUV segment, high ground clearance, large boot for size",
+      "cons": "Underpowered engine, 2 airbags in base, cramped for 5 adults",
+      "rivals": "Maruti Ignis, Renault Kwid, Nissan Magnite base variants",
+      "keywords": ["punch", "tata punch", "punch ev", "punch cng"]
+    },
+    "tata_harrier": {
+      "brand": "Tata Motors", "model": "Harrier", "type": "Midsize SUV",
+      "price_range": "₹15.49L - ₹26.44L",
+      "engine": "2.0L Kryotec Diesel, 170 bhp, 350 Nm",
+      "mileage": "16.35 kmpl", "fuel": "Diesel only",
+      "transmission": "6MT / 6AT", "seating": 5, "boot": "425L",
+      "safety_rating": "5-star BNCAP", "airbags": "6",
+      "safety_features": "6 airbags, ABS, EBD, ESP, Hill Hold/Descent, TPMS, ADAS",
+      "key_features": "ADAS Level 2, panoramic sunroof, JBL sound, 10.25-inch display, 400W AC, wireless charging",
+      "pros": "Muscular design, powerful diesel, ADAS, premium interiors, commanding road presence",
+      "cons": "Diesel only (no petrol), fuel efficiency average, rear visibility limited",
+      "rivals": "MG Hector, Jeep Compass, Hyundai Tucson, Skoda Kodiaq base",
+      "keywords": ["harrier", "tata harrier", "harrier diesel"]
+    },
+    "tata_safari": {
+      "brand": "Tata Motors", "model": "Safari", "type": "3-Row Midsize SUV",
+      "price_range": "₹16.19L - ₹27.34L",
+      "engine": "2.0L Kryotec Diesel, 170 bhp, 350 Nm",
+      "mileage": "16.22 kmpl", "fuel": "Diesel only",
+      "transmission": "6MT / 6AT", "seating": "6 or 7", "boot": "420L (3rd row folded)",
+      "safety_rating": "5-star BNCAP", "airbags": "7",
+      "safety_features": "7 airbags, ABS, EBD, ESP, ADAS Level 2, Hill Hold/Descent",
+      "key_features": "3-row seating, panoramic sunroof, ADAS, JBL sound, wireless charging, 360-camera",
+      "pros": "3-row family SUV, powerful diesel, 5-star safety, premium feel",
+      "cons": "Diesel only, 3rd row uncomfortable for adults, large size difficult to park in cities",
+      "rivals": "MG Hector Plus, Hyundai Alcazar, Mahindra Scorpio N",
+      "keywords": ["safari", "tata safari", "new safari"]
+    },
+    "tata_altroz": {
+      "brand": "Tata Motors", "model": "Altroz", "type": "Premium Hatchback",
+      "price_range": "₹6.60L - ₹11.30L",
+      "engine": "1.2L Petrol (86 bhp) / 1.2L Turbo Petrol (110 bhp) / 1.5L Diesel (90 bhp)",
+      "mileage": "19.06 kmpl (petrol) / 25.11 kmpl (diesel)", "fuel": "Petrol / Diesel / CNG",
+      "transmission": "5MT / DCT (turbo)", "seating": 5, "boot": "345L",
+      "safety_rating": "5-star Global NCAP", "airbags": "6",
+      "safety_features": "6 airbags, ABS, EBD, ESP, Corner Stability Control",
+      "key_features": "5-star safety, 10.25-inch infotainment, arcade gaming, iRA connected car, turbo variant",
+      "pros": "Best safety in hatchback segment, diesel option available, premium interiors",
+      "cons": "No automatic in diesel, DCA (dual clutch) can be jerky, after-sales variability",
+      "rivals": "Hyundai i20, Maruti Baleno, Honda Jazz, VW Polo",
+      "keywords": ["altroz", "tata altroz", "altroz turbo", "altroz diesel"]
+    },
+    "mahindra_thar": {
+      "brand": "Mahindra", "model": "Thar", "type": "Off-Road SUV",
+      "price_range": "₹11.35L - ₹17.60L",
+      "engine": "2.0L mStallion Petrol (152 bhp) / 2.2L mHawk Diesel (130 bhp)",
+      "mileage": "15.2 kmpl (petrol) / 18.34 kmpl (diesel)", "fuel": "Petrol / Diesel",
+      "transmission": "6MT / 6AT / 4x4 with low range", "seating": 4,
+      "boot": "Low (lifestyle SUV)", "safety_rating": "4-star ANCAP",
+      "airbags": "2-7", "drive_modes": "4H, 4L, 2H",
+      "safety_features": "ABS, ESC, Hill Hold/Descent, rollover mitigation",
+      "key_features": "Legendary off-road 4x4, convertible top, waterproof interiors, rock crawl mode",
+      "pros": "Unmatched off-road capability, iconic design, strong resale value, great community",
+      "cons": "Only 4-seater, uncomfortable on long highway trips, wide turning radius, poor city fuel efficiency",
+      "rivals": "Force Gurkha, Maruti Jimny, Jeep Wrangler",
+      "keywords": ["thar", "mahindra thar", "thar 4x4", "thar off road"]
+    },
+    "mahindra_scorpio_n": {
+      "brand": "Mahindra", "model": "Scorpio N", "type": "Body-on-Frame SUV",
+      "price_range": "₹13.99L - ₹24.54L",
+      "engine": "2.0L mStallion Turbo Petrol (203 bhp) / 2.2L mHawk Diesel (175 bhp)",
+      "mileage": "15.06 kmpl (petrol) / 16.02 kmpl (diesel)", "fuel": "Petrol / Diesel",
+      "transmission": "6MT / 6AT / AWD available", "seating": "6 or 7",
+      "boot": "189L (7-seat)", "safety_rating": "5-star ANCAP",
+      "airbags": "6", "safety_features": "6 airbags, ABS, ESP, Hill Hold/Descent, TPMS",
+      "key_features": "Body-on-frame, AWD, powerful engines, Meridian sound, 7-seat option, commanding drive",
+      "pros": "Most powerful engine in segment, body-on-frame for rough roads, legendary Scorpio brand",
+      "cons": "Stiff ride on highways, large size, 3rd row only for kids, average fuel efficiency",
+      "rivals": "MG Hector Plus, Tata Safari, Hyundai Alcazar, Toyota Innova Crysta",
+      "keywords": ["scorpio", "scorpio n", "mahindra scorpio", "new scorpio"]
+    },
+    "mahindra_xuv700": {
+      "brand": "Mahindra", "model": "XUV700", "type": "Flagship Midsize SUV",
+      "price_range": "₹13.99L - ₹26.99L",
+      "engine": "2.0L mStallion Turbo Petrol (200 bhp) / 2.2L mHawk Diesel (185 bhp)",
+      "mileage": "14.97 kmpl (petrol) / 16.69 kmpl (diesel)", "fuel": "Petrol / Diesel",
+      "transmission": "6MT / 6AT / AWD", "seating": "5 or 7",
+      "boot": "620L (5-seat)", "safety_rating": "5-star ANCAP",
+      "airbags": "7", "safety_features": "7 airbags, ABS, ESC, ADAS Level 2, TPMS, 360-camera",
+      "infotainment": "10.25-inch + 10.25-inch dual screen",
+      "key_features": "ADAS Level 2, dual 10.25-inch screens, Sony 3D sound, voice-controlled AC, AWD option, panoramic sunroof",
+      "pros": "Value for money flagship, ADAS, massive screens, powerful engines, 5-star safety",
+      "cons": "Long waiting period, some quality control complaints, large size for city",
+      "rivals": "Tata Harrier/Safari, MG Hector, Hyundai Alcazar, Jeep Compass",
+      "keywords": ["xuv700", "xuv 700", "mahindra xuv700"]
+    },
+    "toyota_fortuner": {
+      "brand": "Toyota", "model": "Fortuner", "type": "Full-Size SUV",
+      "price_range": "₹33.43L - ₹51.44L",
+      "engine": "2.7L Petrol (166 bhp) / 2.8L Diesel (204 bhp, 500 Nm)",
+      "mileage": "10.01 kmpl (petrol) / 14.93 kmpl (diesel)", "fuel": "Petrol / Diesel",
+      "transmission": "6MT / 6AT / 4WD", "seating": 7,
+      "boot": "163L (7-seat)", "safety_rating": "5-star ANCAP",
+      "airbags": "7+", "safety_features": "7 airbags, ABS, VSC, DAC, HAC, 4WD system",
+      "key_features": "4WD, massive presence, legendary reliability, third-row seating, strong resale value",
+      "pros": "Unmatched resale value (retains 80%+), legendary reliability, strong off-road, premium feel",
+      "cons": "Very expensive, thirsty petrol engine, cramped 3rd row for adults, old platform",
+      "rivals": "MG Gloster, Jeep Meridian, Skoda Kodiaq, Ford Endeavour (discontinued)",
+      "keywords": ["fortuner", "toyota fortuner", "fortuner diesel", "fortuner 4wd"]
+    },
+    "toyota_innova_crysta": {
+      "brand": "Toyota", "model": "Innova Crysta", "type": "MPV",
+      "price_range": "₹19.77L - ₹26.26L",
+      "engine": "2.4L Diesel (150 bhp, 343 Nm) / 2.7L Petrol (166 bhp)",
+      "mileage": "11.83 kmpl (diesel)", "fuel": "Diesel / Petrol",
+      "transmission": "5MT / 6AT", "seating": "7 or 8",
+      "boot": "Generous 3-row", "safety_rating": "4-star",
+      "airbags": "7", "safety_features": "7 airbags, ABS, VSC, HAC",
+      "key_features": "Best-in-class comfort, powerful diesel, 7-8 seater, captain seats in mid-row, legendary reliability",
+      "pros": "King of comfort for long trips, legendary reliability, strong diesel, best resale value among MPVs",
+      "cons": "Expensive, dated interior design compared to Innova HyCross, no ADAS",
+      "rivals": "Kia Carens, Maruti Ertiga XL6, Mahindra Scorpio N",
+      "keywords": ["innova", "innova crysta", "toyota innova", "crysta"]
+    },
+    "honda_city": {
+      "brand": "Honda", "model": "City", "type": "Midsize Sedan",
+      "price_range": "₹11.77L - ₹15.93L",
+      "engine": "1.5L i-VTEC Petrol (121 bhp, 145 Nm) / 1.5L i-DTEC Diesel (100 bhp)",
+      "mileage": "17.8 kmpl (petrol) / 24.1 kmpl (diesel)", "fuel": "Petrol / Diesel",
+      "transmission": "6MT / CVT", "seating": 5, "boot": "506L",
+      "safety_rating": "2-star Global NCAP", "airbags": "6",
+      "safety_features": "6 airbags, ABS, EBD, VSA, Hill Start Assist",
+      "key_features": "8-inch infotainment, wireless Apple CarPlay, lane watch camera, large 506L boot, diesel option",
+      "pros": "Excellent fuel efficiency (diesel), reliable Honda engine, large boot, comfortable highway cruiser",
+      "cons": "Low safety rating despite 6 airbags, expensive diesel variant, no ADAS",
+      "rivals": "Hyundai Verna, Skoda Slavia, VW Virtus, Maruti Ciaz",
+      "keywords": ["city", "honda city", "city diesel", "city cvt"]
+    },
+    "kia_seltos": {
+      "brand": "Kia", "model": "Seltos", "type": "Compact SUV",
+      "price_range": "₹10.90L - ₹20.05L",
+      "engine": "1.5L Petrol NA (115 bhp) / 1.5L Turbo Petrol (160 bhp) / 1.5L Diesel (116 bhp)",
+      "mileage": "16.5 kmpl (petrol) / 21.0 kmpl (diesel)", "fuel": "Petrol / Diesel",
+      "transmission": "6MT / CVT / 7DCT / 6AT", "seating": 5, "boot": "433L",
+      "safety_rating": "3-star Global NCAP", "airbags": "6",
+      "safety_features": "6 airbags, ABS, EBD, ESC, VSM, Hill Assist, TPMS",
+      "infotainment": "10.25-inch + 10.25-inch dual screen",
+      "key_features": "Dual 10.25-inch screens, Bose sound, ADAS Level 2, panoramic sunroof, ventilated seats, 64-color ambient lighting",
+      "pros": "Premium feel, dual screens, powerful turbo, ADAS, great feature list for price",
+      "cons": "3-star safety (lower than Creta's ANCAP), turbo DCT jerky in traffic, expensive top variant",
+      "rivals": "Hyundai Creta, Maruti Grand Vitara, MG Astor, Skoda Kushaq",
+      "keywords": ["seltos", "kia seltos", "seltos turbo", "seltos diesel"]
+    },
+    "kia_sonet": {
+      "brand": "Kia", "model": "Sonet", "type": "Compact SUV",
+      "price_range": "₹7.99L - ₹15.59L",
+      "engine": "1.2L Petrol (83 bhp) / 1.0L Turbo GDi (120 bhp) / 1.5L CRDi Diesel (100 bhp)",
+      "mileage": "18.2 kmpl (petrol) / 24.1 kmpl (diesel)", "fuel": "Petrol / Diesel",
+      "transmission": "5MT / iMT / 7DCT / 6MT / 6AT", "seating": 5, "boot": "392L",
+      "safety_rating": "3-star Global NCAP", "airbags": "6",
+      "safety_features": "6 airbags, ABS, ESC, Hill Assist, TPMS",
+      "key_features": "10.25-inch infotainment, Bose sound, sunroof, connected car, ADAS Level 1",
+      "pros": "Premium Kia interiors at compact SUV price, good diesel mileage, feature-rich",
+      "cons": "Cramped rear seat, turbo DCT not smooth in slow traffic, 3-star safety",
+      "rivals": "Hyundai Venue, Maruti Brezza, Tata Nexon, Renault Kiger, Nissan Magnite",
+      "keywords": ["sonet", "kia sonet", "sonet diesel", "sonet turbo"]
+    },
+    "mg_hector": {
+      "brand": "MG Motor", "model": "Hector", "type": "Midsize SUV",
+      "price_range": "₹13.98L - ₹21.69L",
+      "engine": "1.5L Turbo Petrol (143 bhp) / 2.0L Diesel (170 bhp) / 1.5L Hybrid",
+      "mileage": "15.81 kmpl (petrol) / 16.48 kmpl (diesel)", "fuel": "Petrol / Diesel / Mild Hybrid",
+      "transmission": "6MT / CVT", "seating": "5", "boot": "587L",
+      "safety_rating": "5-star NCAP", "airbags": "6",
+      "safety_features": "6 airbags, ABS, ESC, TPMS, ADAS Level 2",
+      "key_features": "14-inch portrait touchscreen (largest in India), ADAS Level 2, panoramic sunroof, 400W JBL sound, largest boot in segment",
+      "pros": "Massive 14-inch screen, largest boot (587L), ADAS, powerful diesel, big value proposition",
+      "cons": "Build quality concerns, MG service network still growing, CVT only in petrol",
+      "rivals": "Tata Harrier, Jeep Compass, Hyundai Tucson, Mahindra XUV700 base",
+      "keywords": ["hector", "mg hector", "hector diesel", "hector plus"]
+    }
+  },
+
+  "comparisons": {
+    "creta_vs_seltos": {
+      "title": "Hyundai Creta vs Kia Seltos",
+      "category": "Compact SUV",
+      "creta": {
+        "pros": "5-star ANCAP safety, better ADAS, stronger brand trust, slightly lower price entry",
+        "cons": "Less premium interiors vs Seltos top variant"
+      },
+      "seltos": {
+        "pros": "More premium interiors, dual 10.25-inch screens, Bose sound in more variants, more engine options (5 gearbox choices)",
+        "cons": "3-star NCAP only, more expensive top variants"
+      },
+      "verdict": "Choose Creta for safety priority and better resale. Choose Seltos for premium interiors, more features, and enthusiast driving.",
+      "keywords": ["creta vs seltos", "seltos vs creta", "compare creta seltos"]
+    },
+    "swift_vs_baleno": {
+      "title": "Maruti Swift vs Maruti Baleno",
+      "category": "Hatchback",
+      "swift": {
+        "pros": "Sportier look and feel, lighter weight, more fun to drive, better mileage (23.2 kmpl)",
+        "cons": "Smaller 268L boot, basic infotainment"
+      },
+      "baleno": {
+        "pros": "Larger 318L boot, 6 airbags, HUD display, 9-inch screen, rear AC vents, more premium",
+        "cons": "Only 2-star NCAP, heavier, slightly less mileage"
+      },
+      "verdict": "Choose Swift for driving fun and city use. Choose Baleno for family use, boot space, and premium features.",
+      "keywords": ["swift vs baleno", "baleno vs swift", "compare swift baleno"]
+    },
+    "nexon_vs_brezza": {
+      "title": "Tata Nexon vs Maruti Brezza",
+      "category": "Compact SUV",
+      "nexon": {
+        "pros": "5-star safety (best in class), rear disc brakes, diesel option, powerful turbo petrol, JBL sound",
+        "cons": "Service network smaller than Maruti, some DCA gearbox issues reported"
+      },
+      "brezza": {
+        "pros": "Unmatched Maruti service network, strong resale, reliable petrol engine, 4-star NCAP",
+        "cons": "No diesel option, petrol only, no rear disc brakes in any variant"
+      },
+      "verdict": "Choose Nexon for safety, performance, and diesel lovers. Choose Brezza for reliability, after-sales ease, and resale value.",
+      "keywords": ["nexon vs brezza", "brezza vs nexon", "compare nexon brezza"]
+    },
+    "harrier_vs_hector": {
+      "title": "Tata Harrier vs MG Hector",
+      "category": "Midsize SUV",
+      "harrier": {
+        "pros": "Better build quality, more premium feel, Tata's improving service, 5-star BNCAP, better drive dynamics",
+        "cons": "Diesel only, smaller 425L boot vs Hector's 587L"
+      },
+      "hector": {
+        "pros": "Larger 14-inch touchscreen, biggest boot (587L) in segment, more fuel options (petrol/diesel/hybrid), petrol available",
+        "cons": "MG service network still limited, some build quality concerns"
+      },
+      "verdict": "Choose Harrier for driving experience and build quality. Choose Hector for features, petrol engine, and boot space.",
+      "keywords": ["harrier vs hector", "hector vs harrier"]
+    },
+    "fortuner_vs_scorpio_n": {
+      "title": "Toyota Fortuner vs Mahindra Scorpio N",
+      "category": "Body-on-Frame SUV",
+      "fortuner": {
+        "pros": "Unmatched resale value, legendary reliability, smoother highway ride, more premium, stronger brand status",
+        "cons": "Much more expensive (₹33L+), dated interior, no ADAS"
+      },
+      "scorpio_n": {
+        "pros": "Far more affordable (₹14-25L), more powerful engine options, AWD, 5-star ANCAP, modern features",
+        "cons": "Stiff ride, resale not as strong as Fortuner, 3rd row cramped"
+      },
+      "verdict": "If budget is not a constraint: Fortuner for prestige, reliability, and resale. For value: Scorpio N for power, features, and capability at much lower price.",
+      "keywords": ["fortuner vs scorpio", "scorpio vs fortuner"]
+    },
+    "thar_vs_jimny": {
+      "title": "Mahindra Thar vs Maruti Jimny",
+      "category": "Off-Road SUV",
+      "thar": {
+        "pros": "More powerful, open-top option, iconic brand, better off-road at extreme levels, strong community, solid resale",
+        "cons": "4-seater only, less refined highway manners, heavy steering"
+      },
+      "jimny": {
+        "pros": "5-door (5-seater), more refined on highway, better NVH, lighter and more nimble, advanced 4WD tech (AllGrip Pro)",
+        "cons": "Less powerful (105 bhp), more expensive than Thar for features, smaller community"
+      },
+      "verdict": "Choose Thar for extreme off-road, open-top lifestyle, community, and resale. Choose Jimny for a refined 5-seater off-roader with better highway comfort.",
+      "keywords": ["thar vs jimny", "jimny vs thar"]
+    },
+    "city_vs_verna": {
+      "title": "Honda City vs Hyundai Verna",
+      "category": "Midsize Sedan",
+      "city": {
+        "pros": "Diesel option available (City), excellent diesel mileage (24 kmpl), reliable Honda engine, large 506L boot",
+        "cons": "Only 2-star Global NCAP, less feature-loaded than new Verna, no ADAS"
+      },
+      "verna": {
+        "pros": "6-star ANCAP (safest in class), ADAS Level 2, Bose sound, panoramic sunroof, more powerful turbo engine",
+        "cons": "No diesel option, more expensive top variant, softer suspension"
+      },
+      "verdict": "Choose City for diesel efficiency and proven Honda reliability. Choose Verna for safety, modern tech, ADAS, and sporty driving.",
+      "keywords": ["city vs verna", "verna vs city", "honda city vs hyundai verna"]
+    },
+    "i20_vs_baleno": {
+      "title": "Hyundai i20 vs Maruti Baleno",
+      "category": "Premium Hatchback",
+      "i20": {
+        "pros": "Turbo engine option (120 bhp), Bose sound, diesel available, more sporty design, 6 airbags",
+        "cons": "No Head-Up Display, smaller 311L boot, more expensive turbo DCT variant"
+      },
+      "baleno": {
+        "pros": "Head-Up Display (HUD), larger 318L boot, wide Maruti service network, slightly better mileage, HUD unique feature",
+        "cons": "Only 2-star NCAP despite 6 airbags, no turbo engine, no diesel"
+      },
+      "verdict": "Choose i20 for driving enthusiasts (turbo engine, diesel) and Bose audio. Choose Baleno for HUD display, service ease, and value.",
+      "keywords": ["i20 vs baleno", "baleno vs i20"]
+    },
+    "xuv700_vs_harrier": {
+      "title": "Mahindra XUV700 vs Tata Harrier",
+      "category": "Midsize SUV",
+      "xuv700": {
+        "pros": "Petrol and diesel options, AWD available, dual 10.25-inch screens, Sony 3D sound, 7-seat option, better value",
+        "cons": "Long waiting period, some quality control issues reported"
+      },
+      "harrier": {
+        "pros": "Better build quality and fit-finish, more refined diesel, better driving dynamics, Tata's consistent quality",
+        "cons": "Diesel only, 5-seater only, less features per rupee vs XUV700"
+      },
+      "verdict": "Choose XUV700 for value, features, petrol engine, and 7-seat flexibility. Choose Harrier for premium feel, build quality, and driving pleasure.",
+      "keywords": ["xuv700 vs harrier", "harrier vs xuv700"]
+    },
+    "nexon_ev_vs_zs_ev": {
+      "title": "Tata Nexon EV vs MG ZS EV",
+      "category": "Electric SUV",
+      "nexon_ev": {
+        "pros": "Better range (465 km), stronger brand trust for EV, better resale, 5-star safety, more affordable",
+        "cons": "Smaller cabin than ZS EV, lower boot space"
+      },
+      "zs_ev": {
+        "pros": "Larger cabin space, premium interiors, larger boot, more comfortable rear seat",
+        "cons": "Less range (461 km similar), MG service network smaller, lower resale vs Nexon EV"
+      },
+      "verdict": "Choose Nexon EV for better resale, trust, safety, and Tata's EV expertise. Choose ZS EV for larger cabin and premium interiors.",
+      "keywords": ["nexon ev vs zs ev", "zs ev vs nexon ev", "electric car comparison"]
+    }
+  },
+
+  "parts": {
+    "engine": {
+      "name": "Engine",
+      "function": "The heart of the car. Burns fuel and air to generate power that moves the car.",
+      "types": "Petrol (spark ignition), Diesel (compression ignition), Hybrid (petrol + electric motor), Electric motor",
+      "common_issues": "Overheating, oil leaks, misfires, worn piston rings, head gasket failure",
+      "maintenance": "Change engine oil every 5,000-10,000 km. Use correct oil grade. Service air filter every 20,000 km.",
+      "warning_signs": "Oil pressure light, check engine light, knocking sounds, blue/white smoke from exhaust, high fuel consumption",
+      "keywords": ["engine", "motor", "powerplant", "cc", "displacement", "cylinder"]
+    },
+    "alternator": {
+      "name": "Alternator",
+      "function": "Generates electricity while the engine runs. Charges the battery and powers all electrical systems.",
+      "location": "Belt-driven component in engine bay",
+      "lifespan": "7-10 years or 100,000-150,000 km",
+      "common_issues": "Worn brushes, failed bearings, broken drive belt",
+      "warning_signs": "Battery warning light, dim headlights at idle, battery going flat frequently, electrical components malfunctioning",
+      "replacement_cost": "₹3,000-₹12,000 depending on car brand",
+      "keywords": ["alternator", "charging system", "generator", "battery not charging"]
+    },
+    "starter_motor": {
+      "name": "Starter Motor",
+      "function": "Electric motor that cranks (turns) the engine to start it. Only runs for 1-2 seconds during ignition.",
+      "lifespan": "10+ years typically, or 100,000+ starts",
+      "common_issues": "Worn brushes, failed solenoid, damaged flywheel ring gear",
+      "warning_signs": "Clicking sound when turning key (solenoid failing), grinding noise on startup, engine cranking slowly, no crank at all",
+      "replacement_cost": "₹2,500-₹8,000",
+      "keywords": ["starter", "starter motor", "engine wont crank", "clicking sound start"]
+    },
+    "fuel_pump": {
+      "name": "Fuel Pump",
+      "function": "Pumps fuel from the tank to the engine at the required pressure. Modern cars have electric fuel pumps inside the tank.",
+      "lifespan": "100,000-150,000 km",
+      "common_issues": "Clogged filter, worn pump motor, electrical failure",
+      "warning_signs": "Engine sputtering at high speed, loss of power under load, car not starting, high-pitched whining from fuel tank area",
+      "maintenance": "Use quality fuel, avoid running tank below 1/4 (pump uses fuel for cooling), change fuel filter every 40,000 km",
+      "keywords": ["fuel pump", "petrol pump car", "fuel pressure", "engine sputtering"]
+    },
+    "spark_plug": {
+      "name": "Spark Plug",
+      "function": "Creates an electric spark to ignite the air-fuel mixture in petrol engines. Each cylinder has one spark plug.",
+      "types": "Copper (budget, 20,000 km), Iridium (premium, 80,000-100,000 km), Platinum (60,000 km)",
+      "common_issues": "Carbon fouling, worn electrode, oil contamination",
+      "warning_signs": "Rough idle, engine misfires, poor acceleration, high fuel consumption, hard starting, check engine light",
+      "maintenance": "Replace every 30,000-40,000 km (copper) or 80,000 km (iridium). Check gap before fitting.",
+      "replacement_cost": "₹200-₹800 per plug",
+      "keywords": ["spark plug", "spark", "ignition", "misfire", "plug gap"]
+    },
+    "brake_pads": {
+      "name": "Brake Pads",
+      "function": "Friction material that presses against brake discs to slow/stop the car. Wear over time.",
+      "types": "Organic (quiet, budget), Semi-metallic (performance), Ceramic (premium, low dust)",
+      "lifespan": "30,000-60,000 km depending on driving style and city/highway mix",
+      "common_issues": "Worn pads, cracked pads, uneven wear",
+      "warning_signs": "Squealing/screeching noise when braking (wear indicator), grinding metal sound (worn completely), vibration when braking, longer stopping distance, brake pedal pulsation",
+      "replacement_cost": "₹1,500-₹6,000 per axle",
+      "tip": "Always replace in pairs (both front or both rear). Never mix brands.",
+      "keywords": ["brake pads", "brake", "squealing", "brake noise", "brake wear"]
+    },
+    "brake_disc": {
+      "name": "Brake Disc / Rotor",
+      "function": "Metal disc that rotates with the wheel. Brake pads clamp on it to create friction and stop the car.",
+      "types": "Solid disc (rear, budget cars), Vented disc (front, better cooling), Drilled/slotted (performance)",
+      "lifespan": "60,000-100,000 km. Measure thickness - replace if below minimum.",
+      "common_issues": "Warping (causes vibration), scoring, cracking, rusting (normal if parked long)",
+      "warning_signs": "Vibration/pulsation in brake pedal or steering wheel when braking, grinding noise, pulling to one side",
+      "replacement_cost": "₹2,000-₹8,000 per disc",
+      "keywords": ["brake disc", "rotor", "brake rotor", "brake vibration", "brake pulsation"]
+    },
+    "shock_absorber": {
+      "name": "Shock Absorber / Damper",
+      "function": "Controls suspension movement. Dampens the bouncing of springs so the car stays planted on the road.",
+      "types": "Hydraulic (budget), Gas-filled monotube (better), Adaptive/electronic (premium)",
+      "lifespan": "50,000-80,000 km on Indian roads",
+      "common_issues": "Oil leaking from seal, worn bushings, broken strut mount",
+      "warning_signs": "Excessive bouncing after bumps, nose-dive when braking, car swaying in corners, uneven tyre wear, knocking noise from suspension",
+      "replacement_cost": "₹2,000-₹8,000 per shock absorber",
+      "tip": "Always replace in pairs (both front or both rear).",
+      "keywords": ["shock absorber", "damper", "suspension", "bouncy", "rough ride", "knocking suspension"]
+    },
+    "battery": {
+      "name": "Car Battery",
+      "function": "Stores electrical energy to start the engine and power electronics when the engine is off. 12V DC.",
+      "types": "Lead-acid (standard), AGM/EFB (stop-start cars), Lithium (EVs - high voltage)",
+      "lifespan": "3-5 years in Indian climate (heat degrades batteries faster)",
+      "capacity": "Usually 35Ah-90Ah depending on car size",
+      "common_issues": "Sulfation (unused), overcharging, heat damage, terminal corrosion",
+      "warning_signs": "Slow crank on startup, battery light, dim headlights, electrical issues, clicking instead of starting",
+      "maintenance": "Keep terminals clean and tight. Check water level (non-sealed batteries) monthly. Test health annually after 3 years.",
+      "replacement_cost": "₹3,000-₹12,000 depending on Ah rating and brand",
+      "top_brands": "Amaron, Exide, Luminous, Bosch",
+      "keywords": ["battery", "car battery", "dead battery", "battery life", "amaron", "exide"]
+    },
+    "radiator": {
+      "name": "Radiator",
+      "function": "Cools the engine coolant by passing it through a network of tubes with cooling fins. Air flows through the fins to remove heat.",
+      "location": "Front of engine bay, behind front grille",
+      "common_issues": "Leaks (cracked tanks, damaged fins), blockage, scaling, corrosion",
+      "warning_signs": "Engine overheating, coolant level dropping, coolant smell, visible leak under car, steam from hood",
+      "maintenance": "Flush coolant every 2 years. Never run plain water long-term (causes corrosion). Check for stone damage on fins.",
+      "replacement_cost": "₹4,000-₹20,000",
+      "keywords": ["radiator", "overheating", "coolant leak", "radiator leak", "cooling system"]
+    },
+    "thermostat": {
+      "name": "Thermostat",
+      "function": "A temperature-controlled valve. Keeps coolant in engine until it reaches operating temperature (~90°C), then opens to let coolant flow to radiator.",
+      "lifespan": "100,000-150,000 km usually",
+      "common_issues": "Stuck closed (causes overheating), stuck open (engine never warms up, poor fuel efficiency)",
+      "warning_signs": "Engine overheating (stuck closed) or temperature gauge always low/slow to warm (stuck open), heater not producing heat",
+      "replacement_cost": "₹500-₹2,000 (very affordable)",
+      "keywords": ["thermostat", "temperature", "overheating", "engine temp"]
+    },
+    "clutch": {
+      "name": "Clutch",
+      "function": "Connects and disconnects the engine from the gearbox. Pressing clutch pedal disconnects engine so you can change gear. Manual cars only.",
+      "components": "Clutch disc, pressure plate, flywheel, release bearing, fork",
+      "lifespan": "60,000-120,000 km depending on driving style (city driving wears faster)",
+      "common_issues": "Clutch slip (worn disc), dragging clutch (not releasing fully), hard clutch pedal",
+      "warning_signs": "RPM rises but speed doesn't increase (slipping), difficulty engaging gears, burning smell, high clutch bite point, vibration when engaging",
+      "tip": "Never rest foot on clutch pedal while driving. Avoid riding clutch in traffic.",
+      "replacement_cost": "₹8,000-₹25,000",
+      "keywords": ["clutch", "clutch slip", "clutch plate", "gear change", "clutch burning"]
+    },
+    "timing_belt_chain": {
+      "name": "Timing Belt / Timing Chain",
+      "function": "Synchronises the crankshaft and camshaft rotation so valves open/close at the right time. Critical engine component.",
+      "types": "Timing belt (rubber, needs scheduled replacement) / Timing chain (metal, generally maintenance-free)",
+      "replacement_interval": "Timing belt: every 60,000-100,000 km (check manual). Timing chain: inspect at 150,000+ km",
+      "warning_signs": "Ticking from engine (tensioner failing), engine won't start, engine misfires, check engine light with cam/crank sensor codes",
+      "risk": "Broken timing belt = catastrophic engine damage (bent valves). NEVER skip replacement interval.",
+      "cost": "₹5,000-₹20,000 including tensioners and water pump",
+      "keywords": ["timing belt", "timing chain", "cam belt", "engine timing"]
+    },
+    "suspension": {
+      "name": "Suspension System",
+      "function": "Connects car body to wheels. Absorbs road bumps, maintains tyre contact with road, controls handling.",
+      "components": "Springs (coil/leaf), shock absorbers, control arms, ball joints, tie rods, stabilizer bar, bushings",
+      "types": "Front: MacPherson strut (most common), Double wishbone (sportier). Rear: Torsion beam (budget), Multi-link (better)",
+      "maintenance": "Inspect every 30,000 km. Grease ball joints. Replace worn bushings. Get alignment after replacing components.",
+      "warning_signs": "Knocking/clunking over bumps, excessive body roll, uneven tyre wear, car pulling to one side, vibration in steering wheel",
+      "keywords": ["suspension", "suspension noise", "knocking", "rough ride", "spring", "control arm", "ball joint"]
+    },
+    "power_steering": {
+      "name": "Power Steering",
+      "function": "Assists the driver in turning the steering wheel by providing hydraulic or electric assist force.",
+      "types": "Hydraulic (HPS - pump driven by engine), Electric (EPS - uses motor, more efficient), Electro-Hydraulic (EHPS)",
+      "common_issues": "Low/leaking fluid (hydraulic), pump failure, EPS motor fault",
+      "warning_signs": "Heavy/stiff steering especially at low speed, whining noise when turning, steering pulling to one side, EPS warning light",
+      "replacement_cost": "Pump: ₹5,000-₹15,000. EPS motor: ₹8,000-₹25,000",
+      "keywords": ["power steering", "steering heavy", "steering light", "eps", "steering pump", "steering noise"]
+    },
+    "ac_compressor": {
+      "name": "AC Compressor",
+      "function": "Heart of the air conditioning system. Compresses refrigerant gas, enabling the cooling cycle. Belt-driven by engine.",
+      "lifespan": "100,000-150,000 km with regular AC servicing",
+      "common_issues": "Clutch failure, seized bearing, refrigerant leak",
+      "warning_signs": "AC not cooling, AC blowing warm air, knocking/rattling when AC is turned on, compressor clutch not engaging",
+      "maintenance": "Run AC at least once a week even in winter to keep seals lubricated. Service AC every 2 years.",
+      "replacement_cost": "₹8,000-₹30,000",
+      "keywords": ["ac compressor", "ac not cooling", "air conditioning", "ac problem", "ac repair"]
+    },
+    "fuel_injector": {
+      "name": "Fuel Injector",
+      "function": "Precisely sprays atomised fuel directly into the cylinder (or intake manifold). Controlled by ECU for accurate fuel metering.",
+      "types": "Port injection (older), Direct injection (GDi/TSi - modern, more efficient)",
+      "lifespan": "100,000-150,000 km with quality fuel and regular servicing",
+      "common_issues": "Clogged (dirty fuel/old fuel), leaking, electrical failure",
+      "warning_signs": "Engine misfires, rough idle, poor fuel economy, hard starting, check engine light, fuel smell",
+      "maintenance": "Use quality fuel. Add fuel injector cleaner every 20,000-30,000 km. Service at manufacturer intervals.",
+      "replacement_cost": "₹2,000-₹8,000 per injector",
+      "keywords": ["injector", "fuel injector", "injection", "misfire", "rough idle"]
+    },
+    "catalytic_converter": {
+      "name": "Catalytic Converter",
+      "function": "Emission control device. Converts toxic exhaust gases (CO, HC, NOx) into less harmful CO2, N2, and water.",
+      "location": "Exhaust system, close to engine",
+      "lifespan": "100,000-200,000 km in normal conditions",
+      "common_issues": "Clogged (using wrong fuel/misfires), poisoned (oil/coolant contamination), physical damage",
+      "warning_signs": "Check engine light (O2 sensor codes), rotten egg/sulphur smell, rattle from underneath, failed emission test, reduced power",
+      "tip": "Driving with a misfire will destroy the catalytic converter quickly. Fix misfires immediately.",
+      "replacement_cost": "₹15,000-₹50,000 (expensive due to precious metals - platinum, palladium, rhodium)",
+      "keywords": ["catalytic converter", "cat", "exhaust", "emission", "sulphur smell", "rotten egg"]
+    },
+    "wheel_bearing": {
+      "name": "Wheel Bearing / Hub Bearing",
+      "function": "Allows the wheel to rotate smoothly on the axle with minimal friction while supporting the vehicle weight.",
+      "lifespan": "100,000-150,000 km",
+      "common_issues": "Worn races and balls (wear through potholes, water contamination), damaged seals",
+      "warning_signs": "Humming/growling noise that changes with speed (gets louder at higher speed), noise changes when turning (confirms which side - noise reduces when turning toward bad bearing), play in wheel",
+      "diagnosis": "Jack up car, grab tyre at 12 and 6 o'clock, rock back and forth - play = worn bearing",
+      "replacement_cost": "₹2,000-₹8,000 per hub",
+      "keywords": ["wheel bearing", "hub bearing", "humming noise", "grinding noise speed", "bearing noise"]
+    },
+    "oxygen_sensor": {
+      "name": "Oxygen Sensor (O2 Sensor)",
+      "function": "Measures oxygen content in exhaust. ECU uses this to precisely control fuel mixture for efficiency and emission compliance.",
+      "location": "Exhaust pipe (upstream and downstream of catalytic converter)",
+      "lifespan": "60,000-100,000 km (wideband sensors last longer)",
+      "warning_signs": "Check engine light, poor fuel economy (engine running rich/lean), rough idle, failed emission test",
+      "replacement_cost": "₹1,500-₹5,000",
+      "keywords": ["oxygen sensor", "o2 sensor", "lambda sensor", "check engine fuel", "emission sensor"]
+    },
+    "cv_joint": {
+      "name": "CV Joint (Constant Velocity Joint)",
+      "function": "Transfers power from gearbox/differential to driven wheels at a constant speed, even when the wheel is turned or suspension moves.",
+      "location": "Drive shaft connecting gearbox to wheel hub",
+      "lifespan": "100,000-200,000 km if CV boot is intact",
+      "common_issues": "Torn CV boot (grease leaks, then joint fails), worn joint from grease loss",
+      "warning_signs": "Clicking/popping noise when turning at low speed (outer CV joint), vibration when accelerating (inner joint), grease on inside of wheel/tyre (torn boot)",
+      "replacement_cost": "Boot replacement ₹1,500-₹3,000. Full CV joint ₹4,000-₹15,000",
+      "keywords": ["cv joint", "drive shaft", "clicking turning", "cv boot", "axle"]
+    }
+  },
+
+  "technologies": {
+    "abs": {
+      "name": "ABS — Anti-lock Braking System",
+      "function": "Prevents wheels from locking up during heavy braking. Rapidly pulses brake pressure so driver can steer while braking hard.",
+      "benefit": "Allows steering control during emergency braking. Reduces stopping distance on wet roads.",
+      "how_it_works": "Wheel speed sensors detect when a wheel is about to lock. ABS module pulses the brake to that wheel rapidly (10-15 times per second).",
+      "feeling": "You will feel the brake pedal pulsating/vibrating during ABS activation — this is NORMAL. Keep pedal pressed hard.",
+      "mandatory": "Mandatory in all new cars in India from April 2019 (BS6 norm).",
+      "warning": "ABS light staying on = ABS fault. Normal braking works but ABS function is disabled. Get checked.",
+      "keywords": ["abs", "anti lock braking", "abs light", "abs system", "braking"]
+    },
+    "ebd": {
+      "name": "EBD — Electronic Brakeforce Distribution",
+      "function": "Automatically adjusts braking force between front and rear axles based on load. Prevents rear wheel lockup.",
+      "benefit": "Maximises braking efficiency. Prevents tail-end instability under braking when carrying passengers/luggage.",
+      "relation_to_abs": "Works together with ABS. ABS prevents lockup, EBD distributes force optimally.",
+      "keywords": ["ebd", "electronic brakeforce", "brake distribution"]
+    },
+    "esp_esc": {
+      "name": "ESP / ESC — Electronic Stability Program / Control",
+      "function": "Detects and prevents loss of control (skidding, oversteer, understeer) by automatically applying individual wheel brakes and reducing engine power.",
+      "benefit": "Can prevent accidents in sudden swerving, wet roads, or cornering too fast. Reduces rollover risk in SUVs.",
+      "how_it_works": "Uses steering angle sensor, yaw rate sensor, and wheel speed sensors. If car is going in a different direction than steering input, ESP applies individual brakes to correct the trajectory.",
+      "variations": "VSC (Toyota), ESC (Hyundai/Kia), VDC (Nissan), DSC (BMW/Jaguar), PSM (Porsche) - all do the same thing.",
+      "keywords": ["esp", "esc", "stability control", "electronic stability", "skid control", "vsm", "vsc"]
+    },
+    "tpms": {
+      "name": "TPMS — Tyre Pressure Monitoring System",
+      "function": "Monitors air pressure in all 4 tyres and alerts driver if any tyre falls significantly below recommended pressure.",
+      "types": "Direct TPMS (pressure sensors in each wheel - more accurate) / Indirect TPMS (uses ABS wheel speed sensors to detect low-pressure tyre rotation changes)",
+      "benefit": "Prevents driving on under-inflated tyres — improves safety, fuel efficiency, and tyre life.",
+      "warning_threshold": "Typically alerts at 25% below recommended pressure",
+      "action": "When TPMS light comes on: check all 4 tyres at the nearest pump. If a tyre looks flat, change to spare immediately.",
+      "mandatory": "Mandatory in India for all new passenger vehicles from 2022.",
+      "keywords": ["tpms", "tyre pressure", "tyre pressure sensor", "tyre warning light", "pressure monitor"]
+    },
+    "hill_hold": {
+      "name": "Hill Hold Assist / Hill Start Assist (HSA)",
+      "function": "Automatically holds brakes for 2-3 seconds when starting on an incline, preventing rollback while you move your foot from brake to accelerator.",
+      "benefit": "Essential for stop-start driving on hilly roads. Prevents accidents from rollback.",
+      "how_it_works": "Uses incline sensor to detect slope. Maintains brake pressure briefly after you release the brake pedal.",
+      "keywords": ["hill hold", "hill start", "hill assist", "hsa", "rollback", "slope"]
+    },
+    "hill_descent": {
+      "name": "Hill Descent Control (HDC)",
+      "function": "Automatically controls braking when descending steep slopes. Maintains a slow, controlled speed (typically 5-7 km/h) without driver input.",
+      "benefit": "Essential for off-road driving on steep, rocky descents. Driver can focus on steering, not braking.",
+      "found_in": "Mostly 4WD/AWD SUVs — Thar, Fortuner, Scorpio N, Harrier, XUV700, etc.",
+      "keywords": ["hill descent", "hdc", "off road", "steep slope", "4x4 control"]
+    },
+    "adas": {
+      "name": "ADAS — Advanced Driver Assistance Systems",
+      "function": "Collection of safety technologies using cameras, radar, and sensors to assist the driver and prevent accidents.",
+      "level_1_features": "Lane Departure Warning (LDW), Forward Collision Warning (FCW), Blind Spot Detection (BSD), Rear Cross Traffic Alert (RCTA)",
+      "level_2_features": "Lane Keep Assist (LKA - actively steers), Adaptive Cruise Control (ACC - maintains distance), Automatic Emergency Braking (AEB - auto brakes if collision imminent)",
+      "cars_with_adas_india": "Hyundai Creta (Level 2), Kia Seltos (Level 2), Hyundai Verna (Level 2), Mahindra XUV700 (Level 2), Tata Harrier (Level 2), MG Hector (Level 2), Mercedes/BMW/Audi (Level 2+)",
+      "important": "ADAS is an ASSISTANCE system — driver must always pay attention. It is NOT self-driving.",
+      "keywords": ["adas", "lane assist", "autonomous", "collision warning", "automatic braking", "lane departure", "adaptive cruise"]
+    },
+    "airbags": {
+      "name": "Airbags / SRS (Supplemental Restraint System)",
+      "function": "Deploy instantly in a collision to cushion occupants and prevent head/chest impact with steering wheel, dashboard, or windows.",
+      "types": "Front airbags (driver + passenger - mandatory), Side airbags (protect torso), Curtain airbags (protect head in side collision/rollover), Knee airbags (protect knees), Rear airbags (luxury cars)",
+      "deployment": "Deploys within 20-30 milliseconds at impact speeds above ~20-30 km/h.",
+      "mandatory": "Driver and passenger front airbags mandatory in India from 2019.",
+      "6_airbags_means": "2 front + 2 side (chest) + 2 curtain (head). This combination gives much better protection than 2 airbags.",
+      "warning": "Never put children in front seat with active airbag. Airbag force can seriously injure a child.",
+      "keywords": ["airbag", "srs", "airbag light", "safety airbag", "side airbag", "curtain airbag"]
+    },
+    "cruise_control": {
+      "name": "Cruise Control",
+      "function": "Maintains a constant set speed without the driver pressing the accelerator. For relaxed highway driving.",
+      "types": "Standard cruise control (fixed speed), Adaptive Cruise Control/ACC (maintains distance from vehicle ahead automatically using radar)",
+      "use": "Best for highways (>60 km/h). Do NOT use in heavy traffic, rain, or winding roads.",
+      "benefit": "Reduces driver fatigue on long trips. Improves fuel efficiency by maintaining steady speed.",
+      "keywords": ["cruise control", "acc", "adaptive cruise", "speed control", "highway driving"]
+    },
+    "turbo": {
+      "name": "Turbocharger",
+      "function": "Uses exhaust gas to spin a turbine that forces more air into the engine, allowing more fuel to be burned and more power generated from a smaller engine.",
+      "benefit": "More power from smaller engine (better mileage + power), called 'downsizing'. A 1.0L turbo can match a 1.5L NA engine's power with better efficiency.",
+      "turbo_lag": "The 0.5-1 second delay before power kicks in, especially at low RPM. Minimised in modern engines.",
+      "common_in_india": "Hyundai i20 1.0T, Hyundai Venue 1.0T, Kia Sonet 1.0T, Mahindra Scorpio N 2.0T, XUV700 2.0T, Brezza (mild turbo)",
+      "maintenance": "Warm up and cool down engine before shutdown (no hard driving on first 2 minutes). Use quality synthetic oil. Change oil on time.",
+      "keywords": ["turbo", "turbocharger", "turbo engine", "turbocharged", "boost", "turbo lag"]
+    },
+    "hybrid": {
+      "name": "Hybrid Engine System",
+      "function": "Combines a petrol engine with an electric motor and battery to improve fuel efficiency.",
+      "types": "Mild Hybrid (electric motor assists but cannot drive alone — 48V system), Full/Strong Hybrid (can drive on electric alone at low speeds — Toyota/Maruti), Plug-in Hybrid/PHEV (can be charged externally)",
+      "mileage_benefit": "Mild hybrid: 5-10% better mileage. Strong hybrid: 30-40% better mileage (Innova HyCross, Grand Vitara get 27+ kmpl).",
+      "cars_in_india": "Maruti Grand Vitara (strong hybrid: 27.97 kmpl), Toyota Innova HyCross (21.1 kmpl), Maruti Ertiga (mild hybrid), Hyundai Verna (mild hybrid)",
+      "keywords": ["hybrid", "hybrid car", "mild hybrid", "strong hybrid", "hybrid mileage", "innova hycross"]
+    },
+    "cvt": {
+      "name": "CVT — Continuously Variable Transmission",
+      "function": "Automatic gearbox with no fixed gears. Uses a belt and pulley system to provide infinite gear ratios, always keeping engine at optimal RPM.",
+      "benefit": "Smooth acceleration with no gear shifts. Good fuel efficiency. Ideal for city driving.",
+      "drawback": "Rubber-band feel during hard acceleration (RPM rises before speed). Not sporty. Less durable under heavy loads.",
+      "cars_with_cvt": "Honda City, Honda Amaze, Hyundai Creta (1.5 NA petrol), Kia Seltos (1.5 NA), Maruti Ciaz, Maruti Ertiga",
+      "keywords": ["cvt", "cvt gearbox", "automatic", "cvt transmission", "continuously variable"]
+    },
+    "amt": {
+      "name": "AMT — Automated Manual Transmission",
+      "function": "A manual gearbox with automated clutch and gear selection. No clutch pedal. Budget alternative to full automatic.",
+      "benefit": "Cheaper than proper automatic. Good fuel efficiency (close to manual). Easy in city traffic.",
+      "drawback": "Jerky gear changes especially at low speed. Slow shifts. Not smooth at all. Called 'nodding' or 'head-bobbing'.",
+      "cars_with_amt": "Maruti Swift, Baleno, Brezza, WagonR (AMT), Tata Nexon, Tata Punch, Renault Kiger",
+      "tip": "In traffic/low speed, ease off accelerator slightly before shifts to reduce jerk.",
+      "keywords": ["amt", "amt gearbox", "auto gear", "automated manual", "clutchless"]
+    },
+    "dct": {
+      "name": "DCT — Dual Clutch Transmission",
+      "function": "Two separate clutches (one for odd gears, one for even). Pre-selects next gear for lightning-fast shifts. Very sporty.",
+      "benefit": "Fastest gear shifts of any automatic. Sporty and efficient. Better than torque converter in performance.",
+      "drawback": "Can be jerky/hesitant in slow traffic (not designed for crawling). Some reliability concerns at high mileage.",
+      "cars_with_dct": "Hyundai i20 1.0T, Hyundai Venue 1.0T, Kia Sonet 1.5D, Kia Seltos 1.5T, Volkswagen Taigun, Skoda Kushaq",
+      "keywords": ["dct", "dual clutch", "dsg", "pdk", "dct gearbox", "fast gearbox"]
+    },
+    "four_wheel_drive": {
+      "name": "4WD / AWD — Four-Wheel Drive / All-Wheel Drive",
+      "function": "Sends power to all 4 wheels for better traction on slippery/rough terrain.",
+      "types": "Part-time 4WD (manual selection, for off-road only — Thar, Fortuner), Full-time AWD (always active, automatic — Kia Seltos AWD), On-demand AWD (normally 2WD, automatically adds rear when needed)",
+      "when_to_use_4L": "Only for extreme off-road (rocks, deep mud). Below 40 km/h. Never on tarmac.",
+      "when_to_use_4H": "Slippery roads, gravel, sand, light off-road.",
+      "cars_with_4wd": "Mahindra Thar (4x4), Toyota Fortuner (4WD), Scorpio N (4WD optional), Jeep Compass, XUV700 AWD, Kia Seltos AWD",
+      "keywords": ["4wd", "4x4", "awd", "all wheel drive", "four wheel drive", "off road drive"]
+    },
+    "paddle_shifters": {
+      "name": "Paddle Shifters",
+      "function": "Buttons behind steering wheel that allow manual gear selection in an automatic/DCT gearbox for a sporty driving feel.",
+      "use": "Pull right paddle (+) to upshift. Pull left paddle (-) to downshift. Useful for engine braking on hills or spirited driving.",
+      "found_in": "Hyundai Creta, Kia Seltos (turbo), Hyundai Verna, Mahindra XUV700, and most sporty automatics.",
+      "keywords": ["paddle shifter", "paddle shift", "steering paddle", "manual mode automatic"]
+    },
+    "sunroof_vs_moonroof": {
+      "name": "Sunroof vs Moonroof vs Panoramic Roof",
+      "sunroof": "Solid panel that tilts or slides open. Glass or metal.",
+      "moonroof": "Glass panel that lets light in but typically only tilts, doesn't slide fully open.",
+      "panoramic": "Large glass roof spanning most of the roofline. Often split into front (opening) and rear (fixed) sections. More light, less headroom.",
+      "concern": "In India: can cause cabin to heat up significantly. Shade is recommended. Adds weight and can have leak issues with age.",
+      "keywords": ["sunroof", "moonroof", "panoramic", "glass roof", "sunroof vs panoramic"]
+    },
+    "reverse_camera_360": {
+      "name": "Reverse Camera / 360-Degree Camera",
+      "reverse_camera": "Single camera at rear. Shows rear view with parking guidelines. Helps avoid reversing into obstacles.",
+      "360_camera": "4 cameras (front, rear, left mirror, right mirror) stitched together to create a bird's-eye view of the car from above. Much easier for parking.",
+      "found_in": "Reverse camera: most cars above ₹8L. 360-camera: Hyundai Creta, Kia Seltos, Mahindra XUV700, MG Hector, Tata Harrier, etc.",
+      "keywords": ["reverse camera", "parking camera", "360 camera", "surround view", "bird eye view"]
+    }
+  },
+
+  "fuel_types": {
+    "petrol": {
+      "name": "Petrol",
+      "pros": "Smoother/quieter engine, lower maintenance cost, widely available, better for short-distance city use",
+      "cons": "Higher fuel cost per km than diesel, less efficient for long highway trips",
+      "best_for": "City use under 10,000 km/year, short commutes",
+      "keywords": ["petrol", "petrol engine", "gasoline"]
+    },
+    "diesel": {
+      "name": "Diesel",
+      "pros": "Better fuel efficiency (kmpl), more torque (better for highway/loaded driving), cheaper per litre than petrol",
+      "cons": "Higher initial car price (₹1-2L more), louder/vibration at idle, higher maintenance (DPF, more complex), restricted in some city centres",
+      "best_for": "Highway driving, 15,000+ km/year, goods carrying, long trips",
+      "keywords": ["diesel", "diesel engine", "diesel car"]
+    },
+    "cng": {
+      "name": "CNG — Compressed Natural Gas",
+      "pros": "Very cheap running cost (₹2-3/km vs ₹6-8/km petrol), environmentally cleaner",
+      "cons": "Boot space reduced (tank takes space), limited CNG stations in smaller cities, reduced power vs petrol, refuelling takes longer",
+      "best_for": "Taxi/cab operators, high daily mileage drivers in cities with good CNG infra",
+      "cng_cities": "Mumbai, Delhi, Ahmedabad, Pune, Hyderabad, Bangalore (growing)",
+      "keywords": ["cng", "cng car", "compressed natural gas", "cng mileage"]
+    },
+    "electric": {
+      "name": "Electric Vehicle (EV)",
+      "pros": "Zero fuel cost (₹1-2/km charging vs ₹6-8/km petrol), zero emissions, low maintenance (no engine oil, no clutch), smooth silent drive, tax incentives",
+      "cons": "High initial price, range anxiety, charging infrastructure still growing (especially highways), long charging time (vs 5-min fuel fill), battery replacement cost after 8-10 years",
+      "best_for": "City driving under 100 km/day with home charging facility",
+      "range_tips": "Turn off AC at lower speeds, use eco mode, regenerative braking extends range",
+      "keywords": ["electric", "ev", "electric car", "electric vehicle", "ev range", "ev charging"]
+    },
+    "hybrid": {
+      "name": "Hybrid",
+      "pros": "Best mileage (27+ kmpl in strong hybrids), no range anxiety like EVs, no dedicated charging infra needed",
+      "cons": "More expensive than equivalent petrol, complex drivetrain, battery replacement expensive",
+      "best_for": "City+highway mix users who want best mileage without EV charging concerns",
+      "keywords": ["hybrid", "hybrid car", "hybrid mileage", "mild hybrid"]
+    }
+  },
+
+  "maintenance_guide": {
+    "monthly": ["Check tyre pressure (all 4 + spare)", "Check all fluid levels (engine oil, coolant, brake fluid, washer)", "Check all lights working", "Clean air filter (or replace every 20,000 km)"],
+    "every_5000_km": ["Engine oil and filter change", "Check brake pad thickness", "Check tyre wear and rotate if needed"],
+    "every_20000_km": ["Replace air filter", "Replace cabin air filter (pollen filter)", "Inspect brakes fully", "Check spark plugs (replace if copper type)", "Check battery health"],
+    "every_40000_km": ["Replace spark plugs (iridium type)", "Flush brake fluid", "Flush coolant", "Check timing belt (replace if rubber type)", "Check CV boots for cracks", "Check all suspension bushings"],
+    "every_year": ["Full professional inspection", "AC service", "Check wheel alignment", "Battery health test (if over 3 years old)"],
+    "keywords": ["maintenance schedule", "service interval", "service when", "how often service"]
+  }
+}
