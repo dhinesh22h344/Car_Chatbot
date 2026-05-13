@@ -133,7 +133,7 @@ export default function Home() {
 
       {/* Footer note */}
       <footer className="text-center py-8 text-gray-600 text-sm border-t border-gray-900">
-        CarAssist AI — Built with Django + React + Tailwind CSS
+        Car Assistant AI — Built with Django + React + Tailwind CSS
       </footer>
     </div>
   )

@@ -1,6 +1,7 @@
 import { useState, useEffect, useRef } from 'react'
 import { sendMessage, getSuggestions } from '../api'
 import ReplyText from '../components/ReplyText'
+import logo from '../assets/logo.png'
 
 // ── Typing indicator ──────────────────────────────────────────────────────────
 function TypingDots() {
@@ -56,8 +57,8 @@ function Message({ msg }) {
   return (
     <div className="msg-enter flex gap-3">
       {/* Bot avatar */}
-      <div className="w-8 h-8 rounded-full bg-gradient-to-br from-blue-600 to-blue-800 flex items-center justify-center flex-shrink-0 text-base shadow">
-        🚗
+      <div className="w-8 h-8 rounded-full overflow-hidden flex-shrink-0 shadow">
+        <img src={logo} alt="Car Assistant AI" className="w-full h-full object-cover" />
       </div>
 
       <div className="max-w-[82%] space-y-2">
@@ -104,7 +105,7 @@ const WELCOME = {
   id: 0,
   role: 'bot',
   intent: 'greeting',
-  text: "👋 **Hello! I'm CarAssist AI.**\n\nI can help you with:\n🔍 **Car Lookup** — Type any car number (e.g. *TN09AB1234*)\n🔧 **Problem Diagnosis** — Describe what's wrong with your car\n💡 **Warning Lights** — Ask what a dashboard light means\n🛠️ **Maintenance Tips** — Oil, tyres, battery, and more\n⛽ **Mileage Tips** — How to save fuel\n📋 **Insurance & Documents** — PUC, policy info\n\nWhat can I help you with today?",
+  text: "👋 **Hello! I'm Car Assistant AI.**\n\nI can help you with:\n🔍 **Car Lookup** — Type any car number (e.g. *TN09AB1234*)\n🔧 **Problem Diagnosis** — Describe what's wrong with your car\n💡 **Warning Lights** — Ask what a dashboard light means\n🛠️ **Maintenance Tips** — Oil, tyres, battery, and more\n⛽ **Mileage Tips** — How to save fuel\n📋 **Insurance & Documents** — PUC, policy info\n\nWhat can I help you with today?",
 }
 
 export default function Chat() {
@@ -188,7 +189,7 @@ export default function Chat() {
       <div className="bg-gray-900 border-b border-gray-800 px-4 py-2.5 flex items-center justify-between">
         <div className="flex items-center gap-2">
           <span className="w-2 h-2 bg-green-400 rounded-full animate-pulse" />
-          <span className="text-white font-semibold text-sm">CarAssist AI</span>
+          <span className="text-white font-semibold text-sm">Car Assistant AI</span>
           <span className="text-gray-500 text-xs">• Automotive Expert</span>
         </div>
         <button
@@ -207,8 +208,8 @@ export default function Chat() {
 
         {loading && (
           <div className="flex gap-3">
-            <div className="w-8 h-8 rounded-full bg-gradient-to-br from-blue-600 to-blue-800 flex items-center justify-center flex-shrink-0 text-base">
-              🚗
+            <div className="w-8 h-8 rounded-full overflow-hidden flex-shrink-0">
+              <img src={logo} alt="Car Assistant AI" className="w-full h-full object-cover" />
             </div>
             <div className="bg-gray-800 border border-gray-700 rounded-2xl rounded-tl-sm">
               <TypingDots />

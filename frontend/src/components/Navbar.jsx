@@ -1,4 +1,5 @@
 import { Link, useLocation } from 'react-router-dom'
+import logo from '../assets/logo.png'
 
 const LINKS = [
   { to: '/', label: 'Home' },
@@ -15,8 +16,8 @@ export default function Navbar() {
       <div className="max-w-6xl mx-auto px-4 h-14 flex items-center justify-between">
         {/* Logo */}
         <Link to="/" className="flex items-center gap-2">
-          <span className="text-2xl">🚗</span>
-          <span className="text-white font-bold text-lg">CarAssist</span>
+          <img src={logo} alt="CarAssist logo" className="h-8 w-8 object-contain" />
+          <span className="text-white font-bold text-lg">Car Assistant</span>
           <span className="text-xs bg-blue-600 text-white px-2 py-0.5 rounded-full font-medium">AI</span>
         </Link>
 
